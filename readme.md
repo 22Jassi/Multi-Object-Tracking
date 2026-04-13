@@ -107,13 +107,13 @@ multi-object-tracking/
 ## 📸 Sample Output
 
 ### 🎯 Detection & Tracking
-![Tracking](assets/screenshot6.png)
+![Tracking](assets/screenshot6.jpeg)
 
 ### 📍 Trajectory Visualization
-![Trajectory](assets/screenshot1.png)
+![Trajectory](assets/screenshot1.jpeg)
 
 ### Other screenshots
-![Players1](assets/screenshot2.png)
-![2](assets/screenshot3.png)
-![RunTracking](assets/screenshot5.png)
-![Players2](assets/Screenshot4.png)
+![Players1](assets/screenshot2.jpeg)
+![2](assets/screenshot3.jpeg)
+![RunTracking](assets/screenshot5.jpeg)
+![Players2](assets/Screenshot4.jpeg)
