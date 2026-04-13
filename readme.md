@@ -114,6 +114,6 @@ multi-object-tracking/
 
 ### Other screenshots
 ![Players1](assets/screenshot2.png)
-![ID](assets/screenshot3.png)
+![2](assets/screenshot3.png)
 ![RunTracking](assets/screenshot5.png)
 ![Players2](assets/Screenshot4.png)
